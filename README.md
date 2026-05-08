@@ -15,3 +15,5 @@ npm run dev    # local dev server
 npm run build  # production build
 npm run qa     # data-layer QA harness
 ```
+
+> Note: `npm install` reports 4 transitive-dependency audit warnings (2 moderate, 2 critical) from packages we don't import directly. Deferred for now per project plan; do not run `npm audit fix --force`.
